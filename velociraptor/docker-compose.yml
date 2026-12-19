@@ -1,0 +1,14 @@
+services:
+  velociraptor:
+    container_name: velociraptor
+    build: ./build
+    image: velociraptor-lab:local
+    volumes:
+      - ./data:/velociraptor/:rw
+    env_file: .env
+    ports:
+      - "127.0.0.1:8889:8889"
+      - "192.168.56.1:8000:8000"
+    restart: "no"
+    extra_hosts:
+      - "VelociraptorServer:127.0.0.1"
