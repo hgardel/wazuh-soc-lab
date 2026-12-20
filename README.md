@@ -27,4 +27,3 @@ Laboratório local de monitoramento de segurança com Wazuh, Sysmon e VirtualBox
 ## Status
 - Fase 1: concluída (agentes conectados e alertas chegando ao dashboard)
 - Fase 2: concluída (3 cenários controlados em ambiente isolado, com snapshots antes e depois)
-- Próxima fase: Microsoft Sentinel (planejada)
