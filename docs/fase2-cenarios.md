@@ -20,6 +20,8 @@ Resultados no Discover (agent.name:"ubuntu-endpoint" and rule.groups:"authentica
 
 Resposta: a regra de brute force (2502) disparou depois de cerca de 4 falhas registradas, usando só as regras padrão do Wazuh.
 
+Evidência: `evidence/cenario1-ssh-discover.png` (Discover, 19 resultados, usuário alvo coberto).
+
 Snapshot pós-teste: "Fase 2 pos cenario 1"
 
 ## Cenário 2: Falhas de logon no Windows (brute force local)
@@ -65,7 +67,8 @@ Total de eventos 4625 registrados no SIEM: 10.
 
 ### Evidências
 - Discover com filtro `agent.name:"windows-endpoint" and (data.win.system.eventID:"4625" or data.win.system.eventID:"4740")`.
-- Print dos alertas 60204 e 60115, com nome de usuário e SID cortados.
+- `evidence/cenario2-eventos-4625.png`: Discover com `agent.name:"windows-endpoint" and data.win.system.eventID:"4625"` (10 resultados, lista cortada para ocultar usuário e hostname).
+- O print dos alertas 60204 e 60115 está pendente de upload.
 
 ### Snapshot
 - "Fase 2 pos cenario 2" (16/10/2026, 20:48). Os testes de hoje ficaram fora dele.
