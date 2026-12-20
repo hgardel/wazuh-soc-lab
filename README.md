@@ -1,3 +1,5 @@
+**Português** | [English](README.en.md)
+
 # Wazuh SOC Lab
 
 Laboratório local de monitoramento de segurança com Wazuh, Sysmon e VirtualBox. Todo o ambiente roda em rede isolada (host-only). Nenhuma VM fica exposta à internet.
